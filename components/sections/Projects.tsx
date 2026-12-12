@@ -23,10 +23,10 @@ const projects = [
   },
   {
     id: 2,
-    title: "Dental Clinic",
-    type: "Patients book appointments online, no phone calls needed",
-    image: "/web2.webp",
-    href: "https://eng-d7h.github.io/Dental-clinic/",
+    title: "Nova Dental",
+    type: "Patients watch their treatment in 3D, then book in three taps",
+    image: "/nova-dental.webp",
+    href: "/nova-dental/index.html",
   },
   {
     id: 3,
