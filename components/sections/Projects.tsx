@@ -26,7 +26,7 @@ const projects = [
     title: "Nova Dental",
     type: "Patients watch their treatment in 3D, then book in three taps",
     image: "/nova-dental.webp",
-    href: "/nova-dental/index.html",
+    href: "https://nova-dental-lilac.vercel.app/",
   },
   {
     id: 3,
